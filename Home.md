@@ -1,5 +1,14 @@
 # SwiftElevenLabs
-Swift client and CLI for the ElevenLabs API: text-to-speech, speech-to-text, voices, usage
+
+
+Swift client and CLI for the [ElevenLabs API](https://elevenlabs.io/docs/api-reference):
+text to speech, speech to text, voices and usage.
+
+- **`ElevenLabs`** library: `async`/`await`, `Sendable` value types, typed errors,
+  retry with backoff for rate limits and server errors. No dependencies beyond
+  Foundation; builds on macOS, iOS, tvOS, watchOS, visionOS and Linux.
+- **`elevenlabs`** command-line tool: `tts`, `stt`, `voices`, `usage`, each with
+  `--json` output.
 
 ## Pages
 
